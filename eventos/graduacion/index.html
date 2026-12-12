@@ -95,8 +95,9 @@ section{text-align:center}
 .maes div{text-align:center}
 .cruce{text-align:center}.cruce:before{right:50%;transform:translateX(50%)}
 .msg{text-align:left}
+body.sin-fel .gc .fel,body.sin-fel .fel-txt{display:none}
 @media (prefers-reduced-motion:reduce){.hero .bg,.mosaico .pista{animation:none}.rv{opacity:1;transform:none;transition:none}}
-</style></head><body>
+</style></head><body class="sin-fel">
 <header class="hero"><div class="bg" style="background-image:url(../programa-img/g-portada.jpg)"></div>
 <img class="logo" src="../programa-img/logo-blanco.png" alt="Nagan Music School">
 <div class="kick">Recital de</div><h1 class="serif">Graduación</h1><p class="sub">Programa de Clases Grupales · II Ciclo 2026</p>
@@ -137,8 +138,8 @@ section{text-align:center}
 <div class="ins">Batería</div><div class="nom" style="font-size:1.15rem">Luis Fernando Guzmán Centeno</div><div class="ob" style="color:var(--tenue);font-size:.95rem">Let Go — Hillsong Young &amp; Free</div>
 <div class="fel"><button class="chip" data-fel="luis-fernando-guzman-centeno" data-nom="Luis Fernando Guzmán Centeno">Felicitar</button><button class="cnt" data-ver="luis-fernando-guzman-centeno" hidden></button></div>
 <div class="msgs" id="m-luis-fernando-guzman-centeno"></div></div></div></div></div><div class="bloque"><div class="bt rv">Ceremonia</div><div class="it rv"><div><div class="nom serif">Entrega de diplomas</div></div></div></div></section>
-<section id="felicitar"><div class="kick">Graduandos · II Ciclo 2026</div><h2 class="serif">Felicitá a quien se gradúa</h2>
-<p class="rv" style="color:var(--tenue);margin:-8px 0 14px">Tocá «Felicitar» y dejale un mensaje. Se lo entregamos después del recital.</p>
+<section id="felicitar"><div class="kick">Graduandos · II Ciclo 2026</div><h2 class="serif fel-txt">Felicitá a quien se gradúa</h2>
+<p class="rv fel-txt" style="color:var(--tenue);margin:-8px 0 14px">Tocá «Felicitar» y dejale un mensaje. Se lo entregamos después del recital.</p>
 <div class="mosaico" aria-hidden="true"><div class="pista"><img src="../programa-img/g-f01.jpg" alt="" loading="lazy"><img src="../programa-img/g-f02.jpg" alt="" loading="lazy"><img src="../programa-img/g-f03.jpg" alt="" loading="lazy"><img src="../programa-img/g-f04.jpg" alt="" loading="lazy"><img src="../programa-img/g-f05.jpg" alt="" loading="lazy"><img src="../programa-img/g-f06.jpg" alt="" loading="lazy"><img src="../programa-img/g-f07.jpg" alt="" loading="lazy"><img src="../programa-img/g-f08.jpg" alt="" loading="lazy"><img src="../programa-img/g-f09.jpg" alt="" loading="lazy"><img src="../programa-img/g-f01.jpg" alt="" loading="lazy"><img src="../programa-img/g-f02.jpg" alt="" loading="lazy"><img src="../programa-img/g-f03.jpg" alt="" loading="lazy"><img src="../programa-img/g-f04.jpg" alt="" loading="lazy"><img src="../programa-img/g-f05.jpg" alt="" loading="lazy"><img src="../programa-img/g-f06.jpg" alt="" loading="lazy"><img src="../programa-img/g-f07.jpg" alt="" loading="lazy"><img src="../programa-img/g-f08.jpg" alt="" loading="lazy"><img src="../programa-img/g-f09.jpg" alt="" loading="lazy"></div></div></section>
 <section class="cierre"><div class="kick">Felicidades</div><p class="rv" style="margin-top:10px">A nuestros graduandos: cada clase, ensayo y evaluación ha sido parte de un proceso de compromiso, disciplina y perseverancia. Hoy celebramos esta meta con ustedes. A las familias, gracias por su confianza y acompañamiento. Con la confianza puesta en Dios, que esta noche sea una celebración de su crecimiento.</p></section>
 <section id="maestros"><div class="kick">Maestros</div><div class="maes"><div class="rv">Anthony García<small>Batería</small></div><div class="rv">Jarib Laínez<small>Bajo</small></div><div class="rv">Dariela Pérez<small>Canto</small></div><div class="rv">Jorge Castellanos<small>Guitarra</small></div><div class="rv">Deuel Morales<small>Piano</small></div><div class="rv">Ricardo Nuñez<small>Trompeta</small></div><div class="rv">Keylin Bajurto<small>Violín</small></div><div class="rv">Juan Marcos Ávila<small>Director</small></div></div></section>
@@ -162,10 +163,11 @@ document.querySelectorAll('section[id],.bloque[id]').forEach(s=>so.observe(s));
 
 const FB='https://exodo---nagan-music-school-default-rtdb.firebaseio.com/recital2026/felicitaciones';const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let FBOK=true;
-async function cargar(){try{const r=await fetch(FB+'.json');if(!r.ok)throw 0;const d=await r.json()||{};
+// Sin permiso de la base (o sin conexión) se ocultan las felicitaciones; no hay respaldo por WhatsApp (pedido de Gerencia)
+async function cargar(){try{const r=await fetch(FB+'.json');if(!r.ok)throw 0;document.body.classList.remove('sin-fel');const d=await r.json()||{};
   document.querySelectorAll('[data-ver]').forEach(b=>{const s=b.dataset.ver;const L=Object.values(d[s]||{}).filter(m=>m&&m.t).sort((a,b)=>(a.f||0)-(b.f||0));
     const box=document.getElementById('m-'+s);box.innerHTML=L.map(m=>`<div class="msg"><b>${esc(m.de||'Alguien')}</b>${esc(m.t)}</div>`).join('');
-    b.hidden=!L.length;b.textContent=L.length===1?'1 felicitación':L.length+' felicitaciones'});}catch(e){FBOK=false}}
+    b.hidden=!L.length;b.textContent=L.length===1?'1 felicitación':L.length+' felicitaciones'});}catch(e){FBOK=false;document.body.classList.add('sin-fel')}}
 document.addEventListener('click',e=>{const v=e.target.closest('[data-ver]');if(v){document.getElementById('m-'+v.dataset.ver).classList.toggle('on')}
   const f=e.target.closest('[data-fel]');if(f){abrir(f.dataset.fel,f.dataset.nom)}});
 const H=document.getElementById('hoja'),FM=H.querySelector('form');let ACT=null;
@@ -175,7 +177,7 @@ FM.addEventListener('submit',async e=>{e.preventDefault();const de=FM.de.value.t
   const btn=FM.querySelector('button[type=submit]');btn.disabled=true;
   try{const r=await fetch(FB+'/'+ACT.s+'.json',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({de,t,f:Date.now()})});if(!r.ok)throw 0;
     H.querySelector('.ok').textContent='¡Gracias! Tu mensaje quedó guardado.';await cargar();document.getElementById('m-'+ACT.s).classList.add('on');setTimeout(()=>H.classList.remove('on'),1200)}
-  catch(err){location.href='https://wa.me/50498267794?text='+encodeURIComponent('🎓 Felicitación para '+ACT.n+' de parte de '+de+': '+t)}
+  catch(err){H.querySelector('.ok').textContent='No se pudo enviar. Intentá de nuevo en un momento.'}
   finally{btn.disabled=false}});
 cargar();
 </script></body></html>
