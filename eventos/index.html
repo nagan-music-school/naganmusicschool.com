@@ -205,6 +205,10 @@ a{font-family:inherit;font-weight:300;color:inherit;text-decoration:none}
 .entradas{display:flex;justify-content:space-between;margin-top:12px;padding:8px 30px 0;border-top:1px dashed var(--borde);font-size:.72rem;letter-spacing:.18em;color:var(--sutil);text-transform:uppercase}
 .tandas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:8px auto 0;max-width:560px}
 .tanda{flex:1 1 200px;padding:20px 18px;border:1px solid var(--borde);border-radius:14px;background:rgba(255,255,255,.03);color:inherit;font:inherit;cursor:pointer;text-align:center;transition:border-color .2s,background .2s}
+.tanda-col{flex:1 1 200px;display:flex;flex-direction:column;gap:8px}
+.tanda-col .tanda{flex:1 1 auto}
+.ver-programa{display:block;text-align:center;padding:10px 14px;border-radius:999px;border:1px solid rgba(255,216,77,.45);color:var(--oro);text-decoration:none;font-size:.9rem}
+.ver-programa:hover{background:rgba(255,216,77,.08)}
 .tanda:hover{border-color:var(--oro);background:rgba(255,216,77,.06)}
 .tanda b{display:block;font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:400;color:var(--oro);line-height:1.2}
 .tanda strong{display:block;font-weight:400;font-size:1.02rem;margin-bottom:6px}
@@ -1701,6 +1705,7 @@ function VistaOrden({orden,asientos,onInicio,onSeguirComprando}){
 
         <div className="no-print" style={{marginTop:22,display:"flex",gap:18}}>
           <button className="btn-txt" onClick={onSeguirComprando}>Comprar más boletos</button>
+          {TANDA && <a className="btn-txt" style={{textDecoration:"none"}} href={programaDe(TANDA)}>Ver programa</a>}
         </div>
         <p className="tiny" style={{marginTop:22}}>
           Guarda tu número de orden <b className="oro">{orden.id}</b>. Con él puedes volver a abrir tus boletos desde “Mis boletos”.
@@ -2431,6 +2436,8 @@ function AppTanda(){
 }
 
 /* Pantalla inicial: elegir recital. Cada recital abre su propia sala. */
+// Programa web de cada recital (12 dic 2026): /eventos/en-crescendo/ y /eventos/graduacion/
+function programaDe(t){ return "/eventos/"+(t.id==="intermedio"?"en-crescendo":"graduacion")+"/"; }
 function ElegirTanda(){
   const [libres,setLibres]=useState({});
   useEffect(()=>Store.libresPorTanda(setLibres),[]);
@@ -2447,7 +2454,8 @@ function ElegirTanda(){
         </p>
         <div className="tandas">
           {CONFIG.tandas.map(t=>(
-            <button key={t.id} className="tanda" onClick={()=>irATanda(t.id)}>
+            <div key={t.id} className="tanda-col">
+            <button className="tanda" onClick={()=>irATanda(t.id)}>
               {t.icono && <IconoRecital tipo={t.icono} ancho={54} margen="0 auto 8px"/>}
               <span className="kicker" style={{margin:"0 0 2px",fontSize:".7rem"}}>Recital</span>
               <strong>{t.corto}</strong>
@@ -2456,6 +2464,8 @@ function ElegirTanda(){
               <span>{Date.now()<fechaMs(t.aperturaPublica) ? t.aperturaTxt
                      : libres[t.id]==null ? "Elegir asientos" : `${libres[t.id]} de ${AFORO} butacas disponibles`}</span>
             </button>
+            <a className="ver-programa" href={programaDe(t)}>Ver programa</a>
+            </div>
           ))}
         </div>
       </section>

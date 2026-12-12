@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>En Crescendo · Programa · Nagan Music School</title>
+<meta name="description" content="Recital de estudiantes de nivel básico e intermedio · Domingo 13 de diciembre de 2026 · 3:00 p.m. · Centro Cultural Sampedrano">
+<meta property="og:title" content="En Crescendo · Nagan Music School"><meta property="og:description" content="Programa · Domingo 13 de diciembre · 3:00 p.m.">
+<meta property="og:image" content="https://naganmusicschool.com/eventos/programa-img/c-portada.jpg"><meta name="theme-color" content="#05122E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#05122E;--azul:#0C2450;--azul2:#143A78;--luz:#3A7BD5;--oro:#FFD84D;--blanco:#F2F7FF;--tenue:rgba(242,247,255,.7);--sutil:rgba(242,247,255,.42);--borde:rgba(120,170,255,.2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Calibri Light',Calibri,Carlito,'Segoe UI',system-ui,-apple-system,sans-serif;font-weight:300;background:var(--noche);color:var(--blanco);line-height:1.5;overflow-x:hidden}
+a{color:inherit}
+.serif{font-family:'Playfair Display',Georgia,serif;font-weight:400}
+.kick{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--sutil)}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 22px 34px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center 20%;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,18,46,.15) 0%,rgba(5,18,46,.35) 40%,rgba(5,18,46,.92) 78%,var(--noche) 100%)}
+.hero>*:not(.bg){position:relative;z-index:1}
+.logo{position:absolute!important;top:22px;left:22px;width:118px;opacity:.95}
+.hero h1{font-size:clamp(2.9rem,14vw,4.6rem);line-height:1;margin:8px 0 10px;letter-spacing:-.01em}
+.hero .sub{color:var(--tenue);font-size:1.02rem;max-width:30ch}
+.datos{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 22px;font-size:.95rem}
+.datos b{color:var(--oro);font-weight:400}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:999px;background:var(--oro);color:#0b1a3a;text-decoration:none;font-weight:400;font-size:.98rem;border:0;font-family:inherit;cursor:pointer}
+.btn.f{background:transparent;color:var(--blanco);border:1px solid rgba(242,247,255,.35)}
+.nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 16px;background:rgba(5,18,46,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--borde);scrollbar-width:none}
+.nav a{flex:0 0 auto;font-size:.85rem;padding:7px 13px;border-radius:999px;border:1px solid var(--borde);text-decoration:none;color:var(--tenue)}
+.nav a.on{border-color:var(--oro);color:var(--oro)}
+section{padding:44px 22px 10px;max-width:640px;margin:0 auto;scroll-margin-top:56px}
+h2{font-size:2.1rem;margin:6px 0 22px}
+.bloque{margin-bottom:28px;scroll-margin-top:60px}
+.bt{display:flex;align-items:center;gap:12px;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--oro);margin-bottom:10px}
+.bt:after{content:"";flex:1;height:1px;background:var(--borde)}
+.it{padding:14px 0;border-bottom:1px solid var(--borde);display:flex;gap:14px}
+.it .n{font-family:'Playfair Display',serif;color:var(--oro);font-size:1.05rem;min-width:26px}
+.it .nom{font-size:1.12rem}
+.it .ob{color:var(--tenue);font-size:.95rem}
+.it .ob i{font-style:normal}
+.it .gente{color:var(--sutil);font-size:.86rem;margin-top:3px}
+.lista{list-style:none;margin-top:6px}.lista li{color:var(--tenue);font-size:.92rem;padding:2px 0}.lista li:before{content:"♪ ";color:var(--oro)}
+.receso{text-align:center;color:var(--sutil);font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;padding:18px 0;border-top:1px dashed var(--borde);border-bottom:1px dashed var(--borde);margin:6px 0 28px}
+.grad{margin:4px 0 8px}
+.gc{padding:16px 0;border-bottom:1px solid var(--borde)}
+.gc .top{display:flex;gap:14px;align-items:baseline}
+.gc .ins{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--luz);margin-bottom:2px}
+.gc .fel{margin-top:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.chip{font-size:.82rem;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,216,77,.45);color:var(--oro);background:transparent;font-family:inherit;cursor:pointer}
+.cnt{font-size:.8rem;color:var(--sutil);background:none;border:0;font-family:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.msgs{margin-top:8px;display:none}.msgs.on{display:block}
+.msg{background:rgba(255,255,255,.04);border:1px solid var(--borde);border-radius:12px;padding:9px 12px;margin-top:6px;font-size:.92rem}
+.msg b{display:block;font-weight:400;color:var(--oro);font-size:.78rem;margin-bottom:2px}
+.mosaico{display:flex;gap:4px;overflow:hidden;height:220px;margin:8px -22px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mosaico .pista{display:flex;gap:4px;animation:pasa 50s linear infinite}
+.mosaico img{height:220px;width:95px;object-fit:cover;border-radius:8px;filter:saturate(1.05)}
+@keyframes pasa{to{transform:translateX(-50%)}}
+.cruce{margin:16px 0;padding:24px 20px;border-radius:20px;background:linear-gradient(140deg,var(--azul2),var(--azul) 60%,#0a1d45);border:1px solid var(--borde);position:relative;overflow:hidden}
+.cruce:before{content:"";position:absolute;width:220px;height:220px;right:-70px;top:-90px;border-radius:50%;background:radial-gradient(circle,rgba(255,216,77,.22),transparent 70%)}
+.cruce h3{font-size:1.7rem;margin:6px 0 6px}
+.cruce p{color:var(--tenue);margin-bottom:16px}
+.cierre p{color:var(--tenue);font-size:1.04rem}
+.maes{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin-top:6px}
+.maes div{padding:10px 0;border-bottom:1px solid var(--borde)}.maes small{display:block;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sutil)}
+.insc{text-align:center;padding:30px 20px;border-radius:20px;border:1px solid rgba(255,216,77,.35);background:rgba(255,216,77,.05);margin:12px 0}
+.insc h3{font-size:1.65rem;margin:6px 0 8px}.insc p{color:var(--tenue);margin-bottom:16px}
+.pie{text-align:center;color:var(--sutil);font-size:.82rem;padding:34px 22px 50px}
+.pie a{color:var(--tenue)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}.rv.vis{opacity:1;transform:none}
+.hoja{position:fixed;inset:0;z-index:20;background:rgba(2,8,22,.72);display:none;align-items:flex-end;justify-content:center}
+.hoja.on{display:flex}
+.hoja form{width:100%;max-width:560px;background:var(--azul);border-radius:22px 22px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom));border-top:1px solid var(--borde)}
+.hoja h4{font-family:'Playfair Display',serif;font-weight:400;font-size:1.35rem;margin-bottom:4px}
+.hoja label{display:block;font-size:.78rem;color:var(--sutil);margin:12px 0 4px}
+.hoja input,.hoja textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--borde);border-radius:12px;color:var(--blanco);font:inherit;padding:11px 12px;font-size:16px}
+.hoja textarea{min-height:92px;resize:vertical}
+.hoja .row{display:flex;gap:10px;margin-top:16px}.hoja .row .btn{flex:1}
+.ok{color:#4FD18B;font-size:.9rem;margin-top:8px}
+/* Centrado (12 dic 2026, pedido de Gerencia): portada y programa centrados como el programa de mano */
+.hero{align-items:center;text-align:center}
+.logo{left:50%!important;transform:translateX(-50%)}
+.hero .sub{margin:0 auto}
+.datos{justify-content:center;flex-direction:column;align-items:center;gap:4px}
+.btns{justify-content:center}
+.nav{justify-content:safe center}
+section{text-align:center}
+.bt{justify-content:center}.bt:before{content:"";flex:1;height:1px;background:var(--borde)}
+.it{flex-direction:column;align-items:center;gap:2px}
+.it .n{min-width:0;font-size:.95rem}
+.gc .top{flex-direction:column;align-items:center;gap:2px}
+.gc .fel{justify-content:center}
+.lista li{text-align:center}
+.maes div{text-align:center}
+.cruce{text-align:center}.cruce:before{right:50%;transform:translateX(50%)}
+.msg{text-align:left}
+@media (prefers-reduced-motion:reduce){.hero .bg,.mosaico .pista{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<header class="hero"><div class="bg" style="background-image:url(../programa-img/c-portada.jpg)"></div>
+<img class="logo" src="../programa-img/logo-blanco.png" alt="Nagan Music School">
+<div class="kick">II Ciclo 2026</div><h1 class="serif">En Crescendo</h1><p class="sub">Recital de estudiantes de nivel básico e intermedio</p>
+<div class="datos"><span><b>Domingo 13 de diciembre</b></span><span><b>3:00 p.m.</b></span><span>Centro Cultural Sampedrano · Auditorio I</span></div>
+<div class="btns"><a class="btn" href="#programa">Ver programa</a><a class="btn f" href="https://naganmusicschool.com/eventos/?evento=intermedio">Boletos</a></div></header>
+<nav class="nav"><a href="#programa">Programa</a><a href="#maestros">Maestros</a><a href="#boletos">Boletos</a></nav>
+<section id="programa"><div class="kick">Domingo 13 de diciembre · 3:00 p.m.</div><h2 class="serif">Programa</h2><div class="bloque"><div class="bt rv">Apertura · Ensamble</div><div class="it rv"><div><div class="nom serif">La Bondad de Dios</div><div class="gente">Anthony García · batería</div><div class="gente">Adriana Romero · bajo</div><div class="gente">Wendy Ruíz · canto</div><div class="gente">Josué Aguilar · piano</div></div></div></div><div class="bloque"><div class="bt rv">Batería</div><div class="it rv"><div><div class="nom">Nathan Ulloa</div><div class="ob"><i>Believer — Imagine Dragons</i></div></div></div></div><div class="bloque"><div class="bt rv">Canto</div><div class="it rv"><div><div class="nom">Dinora Montoya</div><div class="ob"><i>Un viaje largo — Marcela Gándara</i></div></div></div><div class="it rv"><div><div class="nom">Yoana Cao</div><div class="ob"><i>Cloud That Will Blossom — Wang Yuean</i></div></div></div><div class="it rv"><div><div class="nom">Raquel Aguilar</div><div class="ob"><i>Tantas historias — Christine D’Clario</i></div></div></div></div><div class="bloque"><div class="bt rv">Guitarra</div><div class="it rv"><div><div class="nom">Nathan Ulloa</div><div class="ob"><i>Vals, Op. 241 — Ferdinando Carulli</i></div></div></div></div><div class="bloque"><div class="bt rv">Piano</div><div class="it rv"><div><div class="nom">Emma Delgado</div><div class="ob"><i>Passacaglia — Händel / Halvorsen</i></div></div></div></div><div class="bloque"><div class="bt rv">Producción musical</div><div class="it rv"><div><div class="nom">Nathalie Bodden</div><div class="ob"><i>Composición original</i></div></div></div></div><div class="bloque"><div class="bt rv">Violín</div><div class="it rv"><div><div class="nom">Fernanda Petit</div><div class="ob"><i>City of Stars — Justin Hurwitz</i></div></div></div><div class="it rv"><div><div class="nom">Francis Carías</div><div class="ob"><i>Lightly Row — Suzuki, Libro 1</i></div></div></div><div class="it rv"><div><div class="nom">Ema Girón</div><div class="ob"><i>Lightly Row — Suzuki, Libro 1</i></div></div></div><div class="it rv"><div><div class="nom">Malka Cáceres</div><div class="ob"><i>Hunters’ Chorus — Suzuki, Libro 2</i></div></div></div></div><div class="bloque"><div class="bt rv">Cierre · Ensamble</div><div class="it rv"><div><div class="nom serif">You Say</div><div class="gente">Anthony García · batería</div><div class="gente">Jonathan Gamero · bajo</div><div class="gente">Ema Girón · canto</div><div class="gente">Keren Ortega · piano</div></div></div></div></section>
+<div class="mosaico" style="margin:20px 0 0" aria-hidden="true"><div class="pista"><img src="../programa-img/c-f01.jpg" alt="" loading="lazy"><img src="../programa-img/c-f02.jpg" alt="" loading="lazy"><img src="../programa-img/c-f03.jpg" alt="" loading="lazy"><img src="../programa-img/c-f04.jpg" alt="" loading="lazy"><img src="../programa-img/c-f05.jpg" alt="" loading="lazy"><img src="../programa-img/c-f06.jpg" alt="" loading="lazy"><img src="../programa-img/c-f07.jpg" alt="" loading="lazy"><img src="../programa-img/c-f08.jpg" alt="" loading="lazy"><img src="../programa-img/c-f09.jpg" alt="" loading="lazy"><img src="../programa-img/c-f10.jpg" alt="" loading="lazy"><img src="../programa-img/c-f11.jpg" alt="" loading="lazy"><img src="../programa-img/c-f01.jpg" alt="" loading="lazy"><img src="../programa-img/c-f02.jpg" alt="" loading="lazy"><img src="../programa-img/c-f03.jpg" alt="" loading="lazy"><img src="../programa-img/c-f04.jpg" alt="" loading="lazy"><img src="../programa-img/c-f05.jpg" alt="" loading="lazy"><img src="../programa-img/c-f06.jpg" alt="" loading="lazy"><img src="../programa-img/c-f07.jpg" alt="" loading="lazy"><img src="../programa-img/c-f08.jpg" alt="" loading="lazy"><img src="../programa-img/c-f09.jpg" alt="" loading="lazy"><img src="../programa-img/c-f10.jpg" alt="" loading="lazy"><img src="../programa-img/c-f11.jpg" alt="" loading="lazy"></div></div>
+<section class="cierre"><div class="kick">Gracias</div><p class="rv" style="margin-top:10px">Cada pieza de esta tarde es fruto de meses de práctica, paciencia y constancia. Gracias, familias, por acompañar a nuestros estudiantes en cada paso de su crecimiento musical. Con la confianza puesta en Dios, celebramos juntos lo que han logrado.</p></section>
+<section id="maestros"><div class="kick">Maestros</div><div class="maes"><div class="rv">Anthony García<small>Batería</small></div><div class="rv">Jarib Laínez<small>Bajo</small></div><div class="rv">Dariela Pérez<small>Canto</small></div><div class="rv">Jorge Castellanos<small>Guitarra</small></div><div class="rv">Deuel Morales<small>Piano</small></div><div class="rv">Ricardo Nuñez<small>Trompeta</small></div><div class="rv">Keylin Bajurto<small>Violín</small></div><div class="rv">Juan Marcos Ávila<small>Director</small></div></div></section>
+<section id="boletos"><div class="cruce rv"><div class="kick" style="color:var(--oro)">Esta misma noche · 6:45 p.m.</div><h3 class="serif">Recital de Graduación</h3><p>Once estudiantes de Clases Grupales cierran su formación con un recital solista. Quedate a celebrarlos.</p>
+<div class="btns"><a class="btn" href="https://naganmusicschool.com/eventos/?evento=graduacion">Comprar boletos para la Graduación</a><a class="btn f" href="../graduacion/">Ver programa de la Graduación</a></div></div>
+<div class="insc rv"><div class="kick" style="color:var(--oro)">Inscripciones 2027</div><h3 class="serif">¿Te inspiraste esta noche?</h3>
+<p>Clases grupales y privadas de piano, guitarra, bajo, batería, violín, canto y más. Matrícula de promoción hasta el 30 de diciembre.</p>
+<a class="btn" href="https://naganmusicschool.com/inscripcion/">Quiero inscribirme</a></div>
+<div class="btns" style="justify-content:center;margin-top:18px"><a class="btn f" href="https://wa.me/?text=Programa%20del%20recital%20En%20Crescendo%20de%20Nagan%20Music%20School%20%C2%B7%2013%20de%20diciembre%20%C2%B7%203%3A00%20p.m.%3A%20https%3A//naganmusicschool.com/eventos/en-crescendo/">Compartir por WhatsApp</a><a class="btn f" href="../programa-en-crescendo.pdf">Programa en PDF</a></div></section>
+<div class="pie">Nagan Music School · San Pedro Sula, Honduras<br><a href="https://naganmusicschool.com">naganmusicschool.com</a> · <a href="https://naganmusicschool.com/eventos/">Boletos</a></div>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const links=[...document.querySelectorAll('.nav a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id],.bloque[id]').forEach(s=>so.observe(s));
+</script></body></html>
