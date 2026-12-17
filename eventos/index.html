@@ -29,8 +29,8 @@
     document.head.appendChild(l);
   });
 </script>
-<title>Recitales de fin de semestre — Boletos | Nagan Music School</title>
-<meta name="description" content="Recitales de fin de semestre de Nagan Music School. Domingo 13 de diciembre en el Auditorio #1 del Centro Cultural Sampedrano: En Crescendo (recital de estudiantes de nivel básico e intermedio) a las 3:00 PM y Recital de Graduación a las 6:45 PM. Elige tu butaca y compra en línea. Preventa desde L. 350 hasta el 5 de diciembre.">
+<title>Eventos | Nagan Music School</title>
+<meta name="description" content="Próximos eventos de Nagan Music School: El Musical, domingo 16 de mayo de 2027. En Crescendo y Recital de Graduación, domingo 20 de junio de 2027.">
 
 <!-- Vista previa al compartir el link en WhatsApp, Instagram y Facebook -->
 <meta property="og:type" content="website">
@@ -38,14 +38,14 @@
 <meta property="og:locale" content="es_HN">
 <meta property="og:url" content="https://naganmusicschool.com/eventos/">
 <meta property="og:title" content="Recitales de fin de semestre · Compra tus boletos">
-<meta property="og:description" content="Domingo 13 de diciembre · Centro Cultural Sampedrano · En Crescendo 3:00 PM y Graduación 6:45 PM. Elige tu butaca en el mapa. Preventa desde L. 350 hasta el 5 de diciembre.">
+<meta property="og:description" content="Próximos eventos de Nagan Music School: El Musical, domingo 16 de mayo de 2027. En Crescendo y Recital de Graduación, domingo 20 de junio de 2027.">
 <meta property="og:image" content="https://naganmusicschool.com/eventos/portada.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Recitales de fin de semestre — Nagan Music School">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Recitales de fin de semestre · Compra tus boletos">
-<meta name="twitter:description" content="Domingo 13 de diciembre · Centro Cultural Sampedrano · En Crescendo 3:00 PM y Graduación 6:45 PM. Elige tu butaca en el mapa.">
+<meta name="twitter:description" content="Próximos eventos de Nagan Music School: El Musical, domingo 16 de mayo de 2027. En Crescendo y Recital de Graduación, domingo 20 de junio de 2027.">
 <meta name="twitter:image" content="https://naganmusicschool.com/eventos/portada.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -203,6 +203,12 @@ a{font-family:inherit;font-weight:300;color:inherit;text-decoration:none}
 .fila{display:grid;grid-template-columns:22px 1fr 22px;align-items:center;gap:8px}
 .pasillo{width:calc(var(--seat) * 1.2);flex:none}
 .entradas{display:flex;justify-content:space-between;margin-top:12px;padding:8px 30px 0;border-top:1px dashed var(--borde);font-size:.72rem;letter-spacing:.18em;color:var(--sutil);text-transform:uppercase}
+.prox{max-width:620px;margin:26px auto 0;border:1px solid var(--borde);border-radius:14px;overflow:hidden;background:rgba(255,255,255,.03);text-align:left}
+.prox-img{display:block;width:100%;height:auto}
+.prox-fila{display:flex;justify-content:space-between;align-items:center;gap:8px 18px;flex-wrap:wrap;padding:16px 20px;border-top:1px solid var(--borde)}
+.prox-fila strong{display:block;font-size:1.05rem;font-weight:500;margin-top:2px}
+.prox-f{text-align:right}.prox-f b{display:block;color:var(--oro);font-weight:500}.prox-f span{font-size:.85rem;opacity:.7}
+@media (max-width:520px){.prox-f{text-align:left}}
 .tandas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:8px auto 0;max-width:560px}
 .tanda{flex:1 1 200px;padding:20px 18px;border:1px solid var(--borde);border-radius:14px;background:rgba(255,255,255,.03);color:inherit;font:inherit;cursor:pointer;text-align:center;transition:border-color .2s,background .2s}
 .tanda-col{flex:1 1 200px;display:flex;flex-direction:column;gap:8px}
@@ -2438,9 +2444,52 @@ function AppTanda(){
 /* Pantalla inicial: elegir recital. Cada recital abre su propia sala. */
 // Programa web de cada recital (12 dic 2026): /eventos/en-crescendo/ y /eventos/graduacion/
 function programaDe(t){ return "/eventos/"+(t.id==="intermedio"?"en-crescendo":"graduacion")+"/"; }
+const RECITALES_PASADOS = Date.now() > new Date("2026-12-14T00:00:00-06:00").getTime();
+function ProximosEventos(){
+  return (
+    <div className="wrap">
+      <section className="hero centro">
+        <img src={LOGO} alt={CONFIG.escuela} className="logo-hero"/>
+        <h1 className="display">Próximos<br/><em>eventos</em></h1>
+        <p className="hero-sub">I semestre 2027</p>
+        <div className="prox">
+          <img className="prox-img" src="/img/musical-2027.jpg" alt="El Musical: The Greatest Showman. Domingo 16 de mayo de 2027."/>
+          <div className="prox-fila"><div><span className="kicker" style={{margin:0,fontSize:".7rem"}}>El Musical</span><strong>The Greatest Showman</strong></div><div className="prox-f"><b>Domingo 16 de mayo de 2027</b><span>Boletos próximamente</span></div></div>
+          <div className="prox-fila"><div><span className="kicker" style={{margin:0,fontSize:".7rem"}}>Cierre de semestre</span><strong>En Crescendo y Recital de Graduación</strong></div><div className="prox-f"><b>Domingo 20 de junio de 2027</b><span>Centro Cultural Sampedrano</span></div></div>
+        </div>
+        <p className="meta" style={{margin:"38px auto 14px",maxWidth:"44ch"}}>
+          Recitales del 13 de diciembre de 2026, ya realizados:
+        </p>
+        <div className="tandas">
+          {CONFIG.tandas.map(t=>(
+            <div key={t.id} className="tanda-col">
+              <div className="tanda" style={{cursor:"default"}}>
+                {t.icono && <IconoRecital tipo={t.icono} ancho={44} margen="0 auto 6px"/>}
+                <strong>{t.corto}</strong>
+                <span>Realizado el 13 de diciembre</span>
+              </div>
+              <a className="ver-programa" href={programaDe(t)}>Ver programa</a>
+            </div>
+          ))}
+        </div>
+      </section>
+      <div className="pie">
+        <div>¿Preguntas sobre nuestros eventos? Escríbenos.</div>
+        <div className="contacto">
+          <a href={waLink(`Hola, quiero información sobre los próximos eventos de Nagan Music School.`)} target="_blank" rel="noopener">
+            WhatsApp {CONFIG.whatsappTexto}
+          </a>
+          <a href={`mailto:${CONFIG.correo}`}>{CONFIG.correo}</a>
+        </div>
+        <div style={{marginTop:16}}>{CONFIG.escuela} · {CONFIG.ciudad}</div>
+      </div>
+    </div>
+  );
+}
 function ElegirTanda(){
   const [libres,setLibres]=useState({});
   useEffect(()=>Store.libresPorTanda(setLibres),[]);
+  if(RECITALES_PASADOS) return <ProximosEventos/>;
   return (
     <div className="wrap">
       <section className="hero centro">
