@@ -253,9 +253,10 @@ tr:last-child td{border-bottom:0}
 .rc .sym{height:40px;display:flex;align-items:center}
 .rc .where{font-family:var(--head);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .rc p{color:var(--muted)}
-.esc{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:300px;gap:10px;margin-top:28px}
+.esc{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:300px;grid-auto-flow:dense;gap:10px;margin-top:28px}
 .esc img{width:100%;height:100%;object-fit:cover;border-radius:var(--r);display:block}
 .esc .w{grid-column:span 2}
+.esc .t{grid-row:span 2}
 .esc-pie{margin:10px 0 0;font-size:14px;color:var(--muted)}
 @media (max-width:760px){.esc{grid-template-columns:repeat(2,1fr);grid-auto-rows:210px}}
 .mus{margin:24px auto 0;max-width:760px;border-radius:var(--r);overflow:hidden;background:#01172C;aspect-ratio:8/3}
@@ -592,10 +593,6 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
     <div class="cc reveal"><span class="lvl">Niveles I y II · presencial</span><h3>Coro</h3><p>Cantar a varias voces, afinar en grupo y subir al escenario.</p><span class="when">Lunes 6:00 PM o sábado 11:00 AM</span></div>
     <div class="cc reveal"><span class="lvl">Niveles III y IV · presencial</span><h3>Ensamble</h3><p>Tocar en banda: escuchar, acompañar y subir al escenario.</p><span class="when">Nivel III: miércoles 8:00 PM o sábado 10:00 AM · Nivel IV: miércoles 7:00 PM o sábado 11:00 AM</span></div>
   </div>
-  <div class="compf">
-    <figure class="reveal"><img src="../img/esc07.jpg" style="object-position:center 22%" loading="lazy" alt="El Coro de Nagan Music School en Camino a Belén"><figcaption>El Coro en Camino a Belén</figcaption></figure>
-    <figure class="reveal"><img src="../img/esc04.jpg" style="object-position:center 72%" loading="lazy" alt="Ensamble de cuerdas de Nagan Music School en Camino a Belén"><figcaption>El ensamble de cuerdas en Camino a Belén</figcaption></figure>
-  </div>
   <div class="extra">
     <div class="box reveal"><h4>Piano funcional para cantantes</h4><p>Curso de 6 meses, abierto al público. Miércoles 6:00 PM, desde el 13 de enero, presencial o en línea. L. 1,500 al mes.</p></div>
     <div class="box reveal"><h4>Clases en línea</h4><p>Instrumento, canto, Lectura y Teoría por videollamada desde donde estés. Necesitas computadora, buena conexión y tu instrumento. Coro y Ensamble son presenciales.</p></div>
@@ -648,14 +645,23 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
     <div class="rc reveal"><div class="sym"><svg width="56" height="34" viewBox="0 0 56 34"><path d="M4 30 A24 24 0 0 1 52 30" fill="none" stroke="#C9A227" stroke-width="2.5" stroke-linecap="round"/><circle cx="28" cy="25" r="3.5" fill="#C9A227"/></svg></div><span class="where">El mismo día · Centro Cultural Sampedrano</span><h3>Recital de Graduación</h3><p>Lo abre el Ensamble de nivel III, y luego cada graduando toca como solista.</p></div>
   </div>
   <div class="esc reveal">
-    <img class="w" src="../img/esc01.jpg" loading="lazy" alt="El auditorio lleno durante Camino a Belén, el Musical de Nagan Music School">
-    <img src="../img/esc02.jpg" loading="lazy" alt="Cantantes en escena en Camino a Belén">
-    <img src="../img/esc03.jpg" loading="lazy" alt="Baterista en Camino a Belén">
-    <img src="../img/esc08.jpg" loading="lazy" alt="El escenario de Camino a Belén, con coro y orquesta">
-    <img src="../img/esc05.jpg" loading="lazy" alt="Tecladista en Camino a Belén">
-    <img class="w" src="../img/esc06.jpg" loading="lazy" alt="Solista en Camino a Belén">
+    <img class="w" src="../img/cb01.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="t" src="../img/cb02.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="t" src="../img/cb03.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="w" src="../img/cb04.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="t" src="../img/cb05.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="t" src="../img/cb06.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="w" src="../img/cb07.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="w" src="../img/cb08.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="w" src="../img/cb09.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="t" src="../img/cb10.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="t" src="../img/cb11.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="w" src="../img/cb12.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="t" src="../img/cb13.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="t" src="../img/cb14.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="w" src="../img/cb15.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
+    <img class="w" src="../img/cb16.jpg" loading="lazy" alt="Estudiantes de Nagan Music School en escena">
   </div>
-  <p class="esc-pie reveal">Camino a Belén · nuestro Musical del II semestre 2026</p>
   <a class="mus reveal" href="/eventos/" aria-label="Próximos eventos"><picture><source srcset="../img/musical-2027.webp" type="image/webp"><img src="../img/musical-2027.jpg" width="2048" height="768" loading="lazy" alt="El Musical: The Greatest Showman. Domingo 16 de mayo de 2027. Nagan Music School."></picture></a>
   <div class="next reveal"><div><b>Cierre del I semestre 2027</b><br><span>En Crescendo y Recital de Graduación: domingo 20 de junio · Centro Cultural Sampedrano</span></div></div>
 </div></section>
