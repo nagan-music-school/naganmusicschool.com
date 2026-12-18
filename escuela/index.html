@@ -71,6 +71,9 @@ section{padding:104px 0}
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero p.lead{color:rgba(255,255,255,.75)}
 .hero .eyebrow{color:var(--gold)}
+.hook{display:block;max-width:520px;margin:-12px 0 28px;font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.82);text-decoration:none;border-left:2px solid var(--gold);padding-left:14px}
+.hook b{color:#fff;font-weight:600}
+.hook:hover{color:#fff}
 .promo{display:flex;gap:14px;align-items:center;margin:28px 0 30px;padding:14px 18px;border:1px solid rgba(201,162,39,.45);border-radius:var(--r);max-width:520px;font-size:17px}
 .promo b{color:var(--gold);font-weight:700;font-family:var(--body)}
 .promo .count{font-family:var(--head);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6);white-space:nowrap}
@@ -383,11 +386,10 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
 }
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 .evbar{display:flex;justify-content:center;align-items:center;gap:6px 14px;flex-wrap:wrap;background:#C9A227;color:#01172C;text-decoration:none;font-family:"Gotham","Montserrat",sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;text-align:center}
-.evbar a{color:inherit;text-decoration:none;white-space:nowrap}
 .evbar .evsep{width:1px;height:14px;background:rgba(1,23,44,.35)}
 .evbar .evt{font-weight:600}
 .evbar b{font-weight:600;border-bottom:1px solid currentColor}
-.evbar a:hover b{border-bottom-width:2px}
+.evbar:hover b{border-bottom-width:2px}
 @media (max-width:760px){.evbar{font-size:10px;letter-spacing:.08em}.evbar .evd{display:none}}
 @media (max-width:430px){.evbar .evsep{display:none}}
 .totop{position:fixed;left:20px;bottom:20px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(1,23,44,.85);color:#fff;font-size:18px;cursor:pointer;z-index:55;opacity:0;pointer-events:none;transition:opacity .3s;display:flex;align-items:center;justify-content:center;text-decoration:none}
@@ -397,7 +399,7 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
 </head>
 <body>
 
-<nav class="nav"><div class="evbar"><a href="/inscripcion/"><span class="evt">Inscripciones abiertas</span><span class="evd"> · Clases desde el 11 de enero</span> <b>Inscribirme →</b></a><i class="evsep" aria-hidden="true"></i><a href="/eventos/"><span class="evt">Próximo evento</span><span class="evd"> · El Musical, 16 de mayo</span> <b>Ver eventos →</b></a></div>
+<nav class="nav"><a class="evbar" href="/inscripcion/"><span class="evt">Inscripciones abiertas</span><span class="evd"> · Inscríbete y canta en El Musical, 16 de mayo</span> <b>Inscribirme →</b></a>
 <div class="wrap">
   <a class="home" href="../" aria-label="Volver a Nagan">
     <img src="../assets/icon-harp.png" alt="">
@@ -405,11 +407,12 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
   </a>
   <ul id="menu">
     <li><a class="inicio" href="../">← Inicio</a></li>
-    <li><a href="#programa">Programa</a></li>
+    <li><a href="#formatos">Precios</a></li>
     <li><a href="#cursos">Cursos</a></li>
     <li><a href="#horarios">Horarios</a></li>
     <li><a href="#maestros">Maestros</a></li>
     <li><a href="#recitales">Recitales</a></li>
+    <li><a href="#programa">Programa</a></li>
     <li><a href="#preguntas">Preguntas</a></li>
     <li><a class="btn btn-gold" href="/inscripcion/" target="_blank" rel="noopener">Inscríbete</a></li>
   </ul>
@@ -424,6 +427,7 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
     <h1>Aprende música con propósito. <em>Sube al escenario desde tu primer semestre.</em></h1>
     <p class="lead">Clases de instrumento y canto en San Pedro Sula y en línea, con maestros que te acompañan y recitales en los teatros de la ciudad.</p>
     <div class="promo"><span><b>50% de descuento en tu matrícula</b> si pagas tu matrícula y enero antes del 30 de diciembre.</span><span class="count" id="countdown"></span></div>
+    <a class="hook" href="#recitales"><b>Este semestre: El Musical, The Greatest Showman.</b> En el programa grupal cantas con el Coro desde tu primer semestre. Domingo 16 de mayo.</a>
     <div class="ctas">
       <a class="btn btn-gold" href="/inscripcion/" target="_blank" rel="noopener">Quiero inscribirme</a>
       <a class="btn btn-line" href="#formatos">Ver formatos y precios</a>
@@ -444,62 +448,6 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
 </div></div>
 
 <!-- POR QUÉ NAGAN -->
-<section class="why" id="programa"><div class="wrap">
-  <div class="grid">
-    <div class="reveal">
-      <div class="eyebrow">Por qué Nagan</div>
-      <h2>Más que clases de música</h2>
-      <div class="pillars" style="margin-top:40px">
-        <div class="pillar"><span class="n">01</span><div><h3>Una familia, no solo una escuela</h3><p>Maestros cercanos, que conocen tu nombre y se interesan en verte crecer, con la exigencia necesaria para que no te rindas.</p></div></div>
-        <div class="pillar"><span class="n">02</span><div><h3>Un escenario real</h3><p>Cantas con el Coro desde tu primer semestre y tocas con tu Ensamble desde el tercero, en El Musical y en los recitales de la escuela.</p></div></div>
-        <div class="pillar"><span class="n">03</span><div><h3>Un programa completo</h3><p>Tu instrumento, Lectura, Teoría, Coro y Ensamble, organizados en 4 niveles con un plan de estudios claro. Sabes siempre en qué nivel estás y qué sigue.</p></div></div>
-        <div class="pillar"><span class="n">04</span><div><h3>Música para cualquier escenario</h3><p>Enseñamos principios universales que sirven en cualquier género: para tocar en tu iglesia, en una banda, en un estudio o simplemente por el gusto de hacer música.</p></div></div>
-      </div>
-    </div>
-    <div class="reveal">
-      <div class="name-story">
-        <div class="heb">נָגַן</div>
-        <div class="eyebrow" style="margin:0">Nagan · hebreo antiguo</div>
-        <h3 style="margin-top:14px">El músico que, cuando toca, cambia algo</h3>
-        <p>Nagan significa músico: aquel que toca con tanto propósito que transforma el ambiente a su alrededor. No es solo quien ejecuta notas, es quien mueve algo en las personas que lo escuchan.</p>
-        <p>Elegimos ese nombre porque define lo que queremos formar: músicos que dominan su instrumento y que tienen algo que decir con él. Músicos que, cuando tocan, algo cambia en la vida y en el corazón de quienes los escuchan.</p>
-      </div>
-      <div class="mv">
-        <div><h4>Misión</h4><p>Formar músicos integrales con una enseñanza accesible, práctica y de calidad, cultivando el amor por la música y las herramientas para expresarse en cualquier género.</p></div>
-        <div><h4>Visión</h4><p>Ser la escuela de música de referencia en Honduras, reconocida por transformar vidas y por formar músicos capaces de brillar en cualquier escenario.</p></div>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<!-- TESTIMONIOS -->
-<section class="voices"><div class="wrap">
-  <div class="sec-head reveal"><div><div class="eyebrow">Lo dicen nuestros estudiantes</div><h2>La Familia Nagan</h2></div><p class="lead">Respuestas reales de nuestra encuesta a estudiantes, noviembre 2026.</p></div>
-  <div class="quotes">
-    <div class="quote reveal"><p>Es muy bonito llegar y sentirse parte de la escuela y no solo un alumno más.</p><cite>Estudiante de bajo · grupal</cite></div>
-    <div class="quote reveal"><p>La forma en que se toca en vivo en los recitales nos da una experiencia de concierto profesional.</p><cite>Estudiante de guitarra · individual</cite></div>
-    <div class="quote reveal"><p>Se siente como una familia y hay un verdadero interés de los profesores en ver crecer a los estudiantes.</p><cite>Estudiante de violín · grupal</cite></div>
-    <div class="quote reveal"><p>Las clases en línea son una buena opción para los adultos que deseamos aprender pero no podemos asistir en persona.</p><cite>Estudiante de piano · individual en línea</cite></div>
-  </div>
-</div></section>
-
-<!-- BUSCADOR DE FORMATO -->
-<section class="finder"><div class="wrap">
-  <div class="sec-head"><div><div class="eyebrow">En 30 segundos</div><h2>¿Qué formato es para ti?</h2></div><p class="lead">Responde tres preguntas y te recomendamos el formato que mejor se adapta a tu edad, tu tiempo y tu manera de aprender.</p></div>
-  <div class="fbox">
-    <div class="q"><h4>1 · ¿Qué edad tiene el estudiante?</h4><div class="opts" data-q="age">
-      <button class="opt" data-v="kid">6 a 9 años</button><button class="opt" data-v="pre">10 u 11 años</button><button class="opt" data-v="teen">12 a 17 años</button><button class="opt" data-v="adult">18 o más</button></div></div>
-    <div class="q"><h4>2 · ¿Dónde vives?</h4><div class="opts" data-q="where">
-      <button class="opt" data-v="sps">San Pedro Sula o cerca</button><button class="opt" data-v="hn">Otra ciudad de Honduras</button><button class="opt" data-v="abroad">Fuera de Honduras</button></div></div>
-    <div class="q"><h4>3 · ¿Qué es más importante para ti?</h4><div class="opts" data-q="prio">
-      <button class="opt" data-v="full">El programa completo, con escenario y comunidad</button><button class="opt" data-v="time">Flexibilidad de horario</button><button class="opt" data-v="pace">Avanzar a mi propio ritmo</button></div></div>
-    <div class="q"><h4>4 · ¿Cuándo puedes asistir?</h4><div class="opts" data-q="when">
-      <button class="opt" data-v="mon">Lunes en la noche</button><button class="opt" data-v="sat">Sábados en la mañana</button><button class="opt" data-v="week">Entre semana, de día o tarde</button></div></div>
-    <div class="result" id="result" aria-live="polite"></div>
-  </div>
-</div></section>
-
-<!-- FORMATOS Y PRECIOS -->
 <section id="formatos"><div class="wrap">
   <div class="sec-head reveal">
     <div><div class="eyebrow">Elige cómo aprender</div><h2>Tres formatos, un mismo programa</h2><p class="lead" style="margin-top:14px">En todos tienes acceso a Coro, Lectura, Teoría y Ensamble, y puedes subir al escenario en nuestros recitales.</p></div>
@@ -515,6 +463,7 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
       <ul>
         <li>Clase de instrumento o canto en grupo, lunes o sábado (miércoles o sábado desde el nivel III).</li>
         <li>Coro (niveles I y II) y Ensamble (niveles III y IV) son parte de tu programa. Lectura y Teoría van incluidas y son opcionales; en violín y trompeta, Lectura es parte del programa.</li>
+        <li>Este semestre cantas con el Coro en El Musical: The Greatest Showman, el 16 de mayo.</li>
         <li>2 años en 4 niveles. Inicias en enero o julio.</li>
       </ul>
       <a class="btn btn-navy" href="/inscripcion/" target="_blank" rel="noopener">Inscribirme en grupal</a>
@@ -549,6 +498,35 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
 </div></section>
 
 <!-- CURSOS -->
+<section class="enroll" id="inscripciones"><div class="wrap">
+  <div class="sec-head"><div><div class="eyebrow">Inscripción</div><h2>Inscribirte es fácil</h2></div><p class="lead" style="color:rgba(255,255,255,.7)">Reserva tu cupo con la matrícula y tu primera mensualidad.</p></div>
+  <div class="steps">
+    <div class="st"><i>1</i><h3>Llena el formulario</h3><p>Unos minutos. Eliges tu clase y tu horario, y te apartamos el cupo 48 horas.</p></div>
+    <div class="st"><i>2</i><h3>Reserva tu cupo</h3><p>Pagas la matrícula y tu primera mensualidad dentro de esas 48 horas.</p></div>
+    <div class="st"><i>3</i><h3>Te confirmamos por WhatsApp</h3><p>Y recibes tu acceso a la plataforma. ¡Bienvenido a la Familia Nagan!</p></div>
+  </div>
+  <div class="tbl"><table class="res">
+    <thead><tr><th>Para reservar tu cupo</th><th>Matrícula</th><th>Primera mensualidad</th><th>Total a pagar</th><th class="promo-col">Total hasta el 30 de diciembre</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Formato">Grupal</td><td data-l="Matrícula">L. 700</td><td data-l="Primera mensualidad">L. 1,500</td><td data-l="Total a pagar">L. 2,200</td><td data-l="Hasta el 30 de diciembre" class="promo-col"><b>L. 1,850</b><small>matrícula de L. 350</small></td></tr>
+      <tr><td data-l="Formato">Semi-individual</td><td data-l="Matrícula">L. 700</td><td data-l="Primera mensualidad">L. 1,900</td><td data-l="Total a pagar">L. 2,600</td><td data-l="Hasta el 30 de diciembre" class="promo-col"><b>L. 2,250</b><small>matrícula de L. 350</small></td></tr>
+      <tr><td data-l="Formato">Individual</td><td data-l="Matrícula">L. 700</td><td data-l="Primera mensualidad">L. 2,300</td><td data-l="Total a pagar">L. 3,000</td><td data-l="Hasta el 30 de diciembre" class="promo-col"><b>L. 2,650</b><small>matrícula de L. 350</small></td></tr>
+      <tr><td data-l="Formato">Fuera de Honduras · individual en línea</td><td data-l="Matrícula"><span class="amt">L. 780<small>30 dólares aprox.</small></span></td><td data-l="Primera mensualidad"><span class="amt">L. 3,120<small>120 dólares aprox.</small></span></td><td data-l="Total a pagar"><span class="amt">L. 3,900<small>150 dólares aprox.</small></span></td><td data-l="Hasta el 30 de diciembre" class="promo-col"><b>L. 3,510</b><small>matrícula de L. 390 · 135 dólares aprox.</small></td></tr>
+    </tbody>
+  </table></div>
+  <p class="after">Este pago se hace una sola vez para reservar tu cupo. Después pagas solo tu mensualidad cada mes, con L. 100 menos si te afilias al débito automático. En grupal, la matrícula se paga cada semestre.</p>
+  <div class="pays">
+    <div><h4>Fechas de pago</h4><p>Del 25 del mes anterior al 5 del mes en curso. Del 6 al 15, recargo de L. 100; del 16 a fin de mes, de L. 200.</p></div>
+    <div><h4>Débito automático</h4><p>Desde tu segunda mensualidad: grupal L. 1,400, semi-individual L. 1,800 e individual L. 2,200 al mes.</p></div>
+    <div><h4>Premio por puntualidad</h4><p>Si pagas todo el semestre a tiempo, recibes 50% de descuento en tu siguiente matrícula.</p></div>
+  </div>
+  <div class="ctas">
+    <a class="btn btn-gold" href="/inscripcion/" target="_blank" rel="noopener">Llenar el formulario</a>
+    <a class="btn btn-line" href="https://wa.me/50498267794?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20inscribirme%20en%20Nagan%20Music%20School" target="_blank" rel="noopener">Tengo dudas · WhatsApp</a>
+  </div>
+</div></section>
+
+<!-- PREGUNTAS -->
 <section class="courses" id="cursos"><div class="wrap">
   <div class="sec-head reveal"><div><div class="eyebrow">Lo que enseñamos</div><h2>10 cursos, 4 niveles cada uno</h2></div><p class="lead">Toca un curso para ver de qué se trata, con quién aprendes y su plan de estudios.</p></div>
   <div class="cgrid" id="cgrid"></div>
@@ -593,6 +571,28 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
 </div></section>
 
 <!-- MAESTROS -->
+<section class="finder"><div class="wrap">
+  <div class="sec-head"><div><div class="eyebrow">En 30 segundos</div><h2>¿Qué formato es para ti?</h2></div><p class="lead">Responde tres preguntas y te recomendamos el formato que mejor se adapta a tu edad, tu tiempo y tu manera de aprender.</p></div>
+  <div class="fbox">
+    <div class="q"><h4>1 · ¿Qué edad tiene el estudiante?</h4><div class="opts" data-q="age">
+      <button class="opt" data-v="kid">6 a 9 años</button><button class="opt" data-v="pre">10 u 11 años</button><button class="opt" data-v="teen">12 a 17 años</button><button class="opt" data-v="adult">18 o más</button></div></div>
+    <div class="q"><h4>2 · ¿Dónde vives?</h4><div class="opts" data-q="where">
+      <button class="opt" data-v="sps">San Pedro Sula o cerca</button><button class="opt" data-v="hn">Otra ciudad de Honduras</button><button class="opt" data-v="abroad">Fuera de Honduras</button></div></div>
+    <div class="q"><h4>3 · ¿Qué es más importante para ti?</h4><div class="opts" data-q="prio">
+      <button class="opt" data-v="full">El programa completo, con escenario y comunidad</button><button class="opt" data-v="time">Flexibilidad de horario</button><button class="opt" data-v="pace">Avanzar a mi propio ritmo</button></div></div>
+    <div class="q"><h4>4 · ¿Cuándo puedes asistir?</h4><div class="opts" data-q="when">
+      <button class="opt" data-v="mon">Lunes en la noche</button><button class="opt" data-v="sat">Sábados en la mañana</button><button class="opt" data-v="week">Entre semana, de día o tarde</button></div></div>
+    <div class="result" id="result" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<!-- FORMATOS Y PRECIOS -->
+<section class="gallery"><div class="wrap">
+  <div class="sec-head reveal"><div><div class="eyebrow">Nuestra comunidad</div><h2>Algunos de nuestros estudiantes</h2></div><div class="arrows"><button aria-label="Anterior" data-dir="-1">←</button><button aria-label="Siguiente" data-dir="1">→</button></div></div>
+  <div class="strip" id="strip"></div>
+</div></section>
+
+<!-- INSCRIPCIÓN -->
 <section class="teachers" id="maestros"><div class="wrap">
   <div class="sec-head reveal"><div><div class="eyebrow">Quiénes te enseñan</div><h2>Nuestros maestros</h2></div><p class="lead">Músicos activos que tocan, graban y producen, y que te acompañan nivel por nivel.</p></div>
   <div class="tgrid">
@@ -651,41 +651,46 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
 </div></section>
 
 <!-- GALERÍA -->
-<section class="gallery"><div class="wrap">
-  <div class="sec-head reveal"><div><div class="eyebrow">Nuestra comunidad</div><h2>Algunos de nuestros estudiantes</h2></div><div class="arrows"><button aria-label="Anterior" data-dir="-1">←</button><button aria-label="Siguiente" data-dir="1">→</button></div></div>
-  <div class="strip" id="strip"></div>
-</div></section>
-
-<!-- INSCRIPCIÓN -->
-<section class="enroll" id="inscripciones"><div class="wrap">
-  <div class="sec-head"><div><div class="eyebrow">Inscripción</div><h2>Inscribirte es fácil</h2></div><p class="lead" style="color:rgba(255,255,255,.7)">Reserva tu cupo con la matrícula y tu primera mensualidad.</p></div>
-  <div class="steps">
-    <div class="st"><i>1</i><h3>Llena el formulario</h3><p>Unos minutos. Eliges tu clase y tu horario, y te apartamos el cupo 48 horas.</p></div>
-    <div class="st"><i>2</i><h3>Reserva tu cupo</h3><p>Pagas la matrícula y tu primera mensualidad dentro de esas 48 horas.</p></div>
-    <div class="st"><i>3</i><h3>Te confirmamos por WhatsApp</h3><p>Y recibes tu acceso a la plataforma. ¡Bienvenido a la Familia Nagan!</p></div>
-  </div>
-  <div class="tbl"><table class="res">
-    <thead><tr><th>Para reservar tu cupo</th><th>Matrícula</th><th>Primera mensualidad</th><th>Total a pagar</th><th class="promo-col">Total hasta el 30 de diciembre</th></tr></thead>
-    <tbody>
-      <tr><td data-l="Formato">Grupal</td><td data-l="Matrícula">L. 700</td><td data-l="Primera mensualidad">L. 1,500</td><td data-l="Total a pagar">L. 2,200</td><td data-l="Hasta el 30 de diciembre" class="promo-col"><b>L. 1,850</b><small>matrícula de L. 350</small></td></tr>
-      <tr><td data-l="Formato">Semi-individual</td><td data-l="Matrícula">L. 700</td><td data-l="Primera mensualidad">L. 1,900</td><td data-l="Total a pagar">L. 2,600</td><td data-l="Hasta el 30 de diciembre" class="promo-col"><b>L. 2,250</b><small>matrícula de L. 350</small></td></tr>
-      <tr><td data-l="Formato">Individual</td><td data-l="Matrícula">L. 700</td><td data-l="Primera mensualidad">L. 2,300</td><td data-l="Total a pagar">L. 3,000</td><td data-l="Hasta el 30 de diciembre" class="promo-col"><b>L. 2,650</b><small>matrícula de L. 350</small></td></tr>
-      <tr><td data-l="Formato">Fuera de Honduras · individual en línea</td><td data-l="Matrícula"><span class="amt">L. 780<small>30 dólares aprox.</small></span></td><td data-l="Primera mensualidad"><span class="amt">L. 3,120<small>120 dólares aprox.</small></span></td><td data-l="Total a pagar"><span class="amt">L. 3,900<small>150 dólares aprox.</small></span></td><td data-l="Hasta el 30 de diciembre" class="promo-col"><b>L. 3,510</b><small>matrícula de L. 390 · 135 dólares aprox.</small></td></tr>
-    </tbody>
-  </table></div>
-  <p class="after">Este pago se hace una sola vez para reservar tu cupo. Después pagas solo tu mensualidad cada mes, con L. 100 menos si te afilias al débito automático. En grupal, la matrícula se paga cada semestre.</p>
-  <div class="pays">
-    <div><h4>Fechas de pago</h4><p>Del 25 del mes anterior al 5 del mes en curso. Del 6 al 15, recargo de L. 100; del 16 a fin de mes, de L. 200.</p></div>
-    <div><h4>Débito automático</h4><p>Desde tu segunda mensualidad: grupal L. 1,400, semi-individual L. 1,800 e individual L. 2,200 al mes.</p></div>
-    <div><h4>Premio por puntualidad</h4><p>Si pagas todo el semestre a tiempo, recibes 50% de descuento en tu siguiente matrícula.</p></div>
-  </div>
-  <div class="ctas">
-    <a class="btn btn-gold" href="/inscripcion/" target="_blank" rel="noopener">Llenar el formulario</a>
-    <a class="btn btn-line" href="https://wa.me/50498267794?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20inscribirme%20en%20Nagan%20Music%20School" target="_blank" rel="noopener">Tengo dudas · WhatsApp</a>
+<section class="why" id="programa"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Por qué Nagan</div>
+      <h2>Más que clases de música</h2>
+      <div class="pillars" style="margin-top:40px">
+        <div class="pillar"><span class="n">01</span><div><h3>Una familia, no solo una escuela</h3><p>Maestros cercanos, que conocen tu nombre y se interesan en verte crecer, con la exigencia necesaria para que no te rindas.</p></div></div>
+        <div class="pillar"><span class="n">02</span><div><h3>Un escenario real</h3><p>Cantas con el Coro desde tu primer semestre y tocas con tu Ensamble desde el tercero, en El Musical y en los recitales de la escuela.</p></div></div>
+        <div class="pillar"><span class="n">03</span><div><h3>Un programa completo</h3><p>Tu instrumento, Lectura, Teoría, Coro y Ensamble, organizados en 4 niveles con un plan de estudios claro. Sabes siempre en qué nivel estás y qué sigue.</p></div></div>
+        <div class="pillar"><span class="n">04</span><div><h3>Música para cualquier escenario</h3><p>Enseñamos principios universales que sirven en cualquier género: para tocar en tu iglesia, en una banda, en un estudio o simplemente por el gusto de hacer música.</p></div></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="name-story">
+        <div class="heb">נָגַן</div>
+        <div class="eyebrow" style="margin:0">Nagan · hebreo antiguo</div>
+        <h3 style="margin-top:14px">El músico que, cuando toca, cambia algo</h3>
+        <p>Nagan significa músico: aquel que toca con tanto propósito que transforma el ambiente a su alrededor. No es solo quien ejecuta notas, es quien mueve algo en las personas que lo escuchan.</p>
+        <p>Elegimos ese nombre porque define lo que queremos formar: músicos que dominan su instrumento y que tienen algo que decir con él. Músicos que, cuando tocan, algo cambia en la vida y en el corazón de quienes los escuchan.</p>
+      </div>
+      <div class="mv">
+        <div><h4>Misión</h4><p>Formar músicos integrales con una enseñanza accesible, práctica y de calidad, cultivando el amor por la música y las herramientas para expresarse en cualquier género.</p></div>
+        <div><h4>Visión</h4><p>Ser la escuela de música de referencia en Honduras, reconocida por transformar vidas y por formar músicos capaces de brillar en cualquier escenario.</p></div>
+      </div>
+    </div>
   </div>
 </div></section>
 
-<!-- PREGUNTAS -->
+<!-- TESTIMONIOS -->
+<section class="voices"><div class="wrap">
+  <div class="sec-head reveal"><div><div class="eyebrow">Lo dicen nuestros estudiantes</div><h2>La Familia Nagan</h2></div><p class="lead">Respuestas reales de nuestra encuesta a estudiantes, noviembre 2026.</p></div>
+  <div class="quotes">
+    <div class="quote reveal"><p>Es muy bonito llegar y sentirse parte de la escuela y no solo un alumno más.</p><cite>Estudiante de bajo · grupal</cite></div>
+    <div class="quote reveal"><p>La forma en que se toca en vivo en los recitales nos da una experiencia de concierto profesional.</p><cite>Estudiante de guitarra · individual</cite></div>
+    <div class="quote reveal"><p>Se siente como una familia y hay un verdadero interés de los profesores en ver crecer a los estudiantes.</p><cite>Estudiante de violín · grupal</cite></div>
+    <div class="quote reveal"><p>Las clases en línea son una buena opción para los adultos que deseamos aprender pero no podemos asistir en persona.</p><cite>Estudiante de piano · individual en línea</cite></div>
+  </div>
+</div></section>
+
+<!-- BUSCADOR DE FORMATO -->
 <section id="preguntas"><div class="wrap faq">
   <div class="reveal"><div class="eyebrow">Preguntas frecuentes</div><h2>Lo que debes saber</h2><p class="lead" style="margin-top:14px">¿No encuentras tu respuesta? Escríbenos por WhatsApp.</p></div>
   <div class="reveal">
