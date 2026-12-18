@@ -71,9 +71,16 @@ section{padding:104px 0}
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero p.lead{color:rgba(255,255,255,.75)}
 .hero .eyebrow{color:var(--gold)}
-.hook{display:block;max-width:520px;margin:-12px 0 28px;font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.82);text-decoration:none;border-left:2px solid var(--gold);padding-left:14px}
-.hook b{color:#fff;font-weight:600}
-.hook:hover{color:#fff}
+section.musband{padding:0}
+.musband{background:#01172C;border-top:1px solid rgba(201,162,39,.35);border-bottom:1px solid rgba(201,162,39,.35)}
+.musband .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;padding-top:44px;padding-bottom:44px}
+.musband picture,.musband img{display:block;width:100%;border-radius:var(--r)}
+.musband img{height:auto;aspect-ratio:8/3;object-fit:cover}
+.musband .k{display:block;font-family:var(--head);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.musband h2{font-family:var(--head);font-weight:300;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:#fff;margin:0 0 14px}
+.musband h2 em{font-style:normal;color:var(--gold)}
+.musband p{color:rgba(255,255,255,.8);margin:0 0 22px;max-width:44ch}
+@media (max-width:820px){.musband .wrap{grid-template-columns:1fr;gap:22px;padding-top:30px;padding-bottom:34px}.musband img{aspect-ratio:16/9}}
 .promo{display:flex;gap:14px;align-items:center;margin:28px 0 30px;padding:14px 18px;border:1px solid rgba(201,162,39,.45);border-radius:var(--r);max-width:520px;font-size:17px}
 .promo b{color:var(--gold);font-weight:700;font-family:var(--body)}
 .promo .count{font-family:var(--head);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6);white-space:nowrap}
@@ -427,7 +434,6 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
     <h1>Aprende música con propósito. <em>Sube al escenario desde tu primer semestre.</em></h1>
     <p class="lead">Clases de instrumento y canto en San Pedro Sula y en línea, con maestros que te acompañan y recitales en los teatros de la ciudad.</p>
     <div class="promo"><span><b>50% de descuento en tu matrícula</b> si pagas tu matrícula y enero antes del 30 de diciembre.</span><span class="count" id="countdown"></span></div>
-    <a class="hook" href="#recitales"><b>Este semestre: El Musical, The Greatest Showman.</b> En el programa grupal cantas con el Coro desde tu primer semestre. Domingo 16 de mayo.</a>
     <div class="ctas">
       <a class="btn btn-gold" href="/inscripcion/" target="_blank" rel="noopener">Quiero inscribirme</a>
       <a class="btn btn-line" href="#formatos">Ver formatos y precios</a>
@@ -439,6 +445,16 @@ footer .fam{display:flex;gap:18px;flex-wrap:wrap}
     <img class="c3" src="../img/st24.jpg" alt="">
   </div>
 </div></header>
+
+<section class="musband" id="musical"><div class="wrap">
+  <a href="#recitales" aria-label="El Musical: The Greatest Showman"><picture><source srcset="../img/musical-2027.webp" type="image/webp"><img src="../img/musical-2027.jpg" width="2048" height="768" alt="El Musical: The Greatest Showman. Domingo 16 de mayo de 2027. Nagan Music School."></picture></a>
+  <div>
+    <span class="k">Tu primer escenario · 16 de mayo</span>
+    <h2>Inscríbete y canta en <em>The Greatest Showman</em></h2>
+    <p>Es nuestro Musical de este semestre, con toda la escuela en escena. En el programa grupal cantas con el Coro desde tu primer semestre.</p>
+    <a class="btn btn-gold" href="/inscripcion/" target="_blank" rel="noopener">Quiero estar en el Musical</a>
+  </div>
+</div></section>
 
 <div class="stats"><div class="wrap">
   <div class="stat"><b>8 años</b><span>formando músicos</span></div>
